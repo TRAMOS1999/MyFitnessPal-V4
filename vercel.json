@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "scan-label.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/api/scan-label", "destination": "/scan-label" }
+  ]
+}
